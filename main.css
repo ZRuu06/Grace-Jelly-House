@@ -1,0 +1,56 @@
+/* Grace Jelly House v2.0 */
+:root{
+    --bg:#2D1B2E;
+    --surface:#5A2145;
+    --text:#FFFFFF;
+    --primary:#FF7EB3;
+    --primary-hover:#FF5C9A;
+    --shadow:0 6px 18px rgba(0,0,0,.4);
+    --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+img{display:block;max-width:100%;}
+a{color:var(--primary);text-decoration:none;transition:.3s;}
+a:hover{color:var(--primary-hover);}
+header{display:flex;justify-content:space-between;align-items:center;background:var(--surface);padding:15px 30px;position:sticky;top:0;}
+header nav{display:flex;gap:24px;}
+header h1{font-family:'Times New Roman',serif;}
+section{width:min(90%,1200px);margin:60px auto;}
+.hero-image{width:100%;max-width:900px;margin:auto;border-radius:var(--radius);box-shadow:var(--shadow);}
+#home{text-align:center;}
+#home h1{font-size:3rem;color:var(--primary);margin:20px 0;}
+button{border:none;cursor:pointer;transition:.3s;}
+#orderBtn{padding:14px 28px;border-radius:10px;background:var(--primary);color:white;font-weight:bold;}
+.location-section{display:flex;gap:60px;align-items:center;flex-wrap:wrap;}
+.location-text,.about-image{flex:1;min-width:280px;}
+.about-image img{border-radius:var(--radius);box-shadow:var(--shadow);}
+#contact{text-align:center;}
+.contact-item{display:flex;justify-content:center;align-items:center;gap:12px;margin:15px 0;}
+.contact-icon{width:30px;}
+#gallery{text-align:center;}
+.slider{display:flex;align-items:center;justify-content:center;gap:20px;max-width:700px;margin:auto;}
+.slider img{border-radius:var(--radius);box-shadow:var(--shadow);transition:opacity .5s;max-height:650px;object-fit:cover;}
+.fade{opacity:0;}
+.slider button{font-size:2rem;padding:12px 18px;background:var(--surface);color:#fff;border-radius:8px;}
+.about-description{text-align:center;max-width:850px;margin:auto;}
+#products{text-align:center;}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;}
+.product-card{background:white;color:#3B2030;padding:15px;border-radius:var(--radius);transition:.3s;}
+.product-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);}
+.product-card img{aspect-ratio:1/1;object-fit:cover;border-radius:12px;}
+footer{background:var(--surface);text-align:center;padding:40px 20px;}
+.quicklinks{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:15px;}
+hr{width:min(90%,1200px);margin:50px auto;border:0;border-top:1px solid #666;}
+#themeBtn{background: transparent;border: none;font-size: 28px;cursor: pointer;transition: .3s;}
+#themeBtn:hover{transform: rotate(20deg) scale(1.2);}
+.light-mode{--bg:#FCEAF2;--surface:#9C1F57;--text:#3B2030;--primary:#E84D8A;--primary-hover:#C61E67;}
+@media(max-width:768px){
+header{flex-direction:column;gap:15px;}
+header nav{flex-wrap:wrap;justify-content:center;}
+.location-section{flex-direction:column;}
+.product-grid{grid-template-columns:1fr;}
+#home h1{font-size:2.2rem;}
+
+}
